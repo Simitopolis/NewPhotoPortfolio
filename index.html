@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Frame.atl — independent photography in Atlanta. Portraits, people and stories."
+    />
+    <title>FRAME.ATL — Photography</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="#home" class="logo">FRAME.ATL®</a>
+
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#book">Book a shoot ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-meta">
+          <span>Atlanta, Georgia — USA</span>
+        </div>
+
+        <h1 class="hero-title">FRAME.ATL</h1>
+
+        <div class="hero-stage">
+          <div class="hero-copy">
+            <h2>
+              LIFE IS<br />
+              NOT POSED.
+            </h2>
+
+            <p>Neither should your memories be.</p>
+
+            <a href="#work" class="button"> Explore my work ↘ </a>
+          </div>
+
+          <div class="hero-collage">
+            <figure class="print print-one">
+              <img src="images/main2.jpg" alt="Black and white portrait" />
+              <figcaption>FIG. 01 — PEOPLE</figcaption>
+            </figure>
+
+            <figure class="print print-two">
+              <img src="images/hero13.jpg" alt="Lifestyle portrait" />
+              <figcaption>FIG. 02 — LIFE</figcaption>
+            </figure>
+
+            <figure class="print print-three">
+              <img src="images/hero14.jpg" alt="Outdoor portrait" />
+              <figcaption>FIG. 03 — MOMENTS</figcaption>
+            </figure>
+
+            <div class="stamp">
+             YOU
+              ARE<br />
+              THE
+              ART.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <a href="#work">Scroll to discover ↓</a>
+        </div>
+      </section>
+
+      <!-- MOVING TEXT -->
+      <div class="marquee" aria-label="Every frame tells a story">
+        <div class="marquee-track" aria-hidden="true">
+          <span>EVERY FRAME TELLS A STORY ✳ </span>
+          <span>EVERY FRAME TELLS A STORY ✳ </span>
+          <span>EVERY FRAME TELLS A STORY ✳ </span>
+          <span>EVERY FRAME TELLS A STORY ✳ </span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO -->
+      <section class="work" id="work">
+        <div class="section-meta">
+          <span>SELECTED WORK — 2026</span>
+        </div>
+
+        <h2 class="display-title reveal">
+          GOOD THINGS<br />
+          <span>GET CAPTURED.</span>
+        </h2>
+
+        <div class="work-intro">
+          <p>A collection 2026</p>
+        </div>
+
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <!-- FULL WIDTH PHOTO -->
+      <section class="feature reveal">
+        <img src="images/main1.png" alt="Editorial photography" />
+
+        <div class="feature-text">
+          <span>DON'T KNOW HOW TO POSE?</span>
+
+          <h2>I GOT YOU.</h2>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about" id="about">
+        <div class="section-meta"></div>
+
+        <div class="about-content reveal">
+          <h2>
+            BE YOURSELF<br />
+            I'LL DO<br />
+            <em>THE REST</em>
+          </h2>
+
+          <div class="about-copy">
+            <p>You don't need to know how to pose. That's my job.</p>
+
+            <p>
+              I'll guide you through every pose, movement, and little detail,
+              helping you feel comfortable, confident, and naturally yourself in
+              front of the camera.
+            </p>
+
+            <p>Just bring yourself. I'll take care of the rest.</p>
+
+            <a href="#book" class="button">Let's create something ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="process" id="process">
+        <div class="section-meta"></div>
+
+        <h2 class="display-title reveal">LET'S MAKE ART.</h2>
+
+        <div class="process-grid">
+          <article>
+            <span>01 /</span>
+            <h3>WE TALK.</h3>
+            <p>Tell me your ideas, your story and what you want to capture.</p>
+          </article>
+
+          <article>
+            <span>02 /</span>
+            <h3>WE CREATE.</h3>
+            <p>We turn those ideas into a photography session.</p>
+          </article>
+
+          <article>
+            <span>03 /</span>
+            <h3>YOU KEEP IT.</h3>
+            <p>Photographs to come back to, again and again.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <footer id="book" class="footer">
+        <div class="section-meta">
+          <span>05 / GET IN TOUCH</span>
+          <span>ATLANTA, GA</span>
+        </div>
+
+        <h2 class="reveal">
+          LET'S<br />
+          SHOOT<span>.</span>
+        </h2>
+
+        <a
+          class="contact-link"
+          href="https://www.instagram.com/frame_atl/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book through Instagram ↗
+        </a>
+
+        <div class="footer-bottom">
+          <span>© FRAME.ATL 2026</span>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+      <button class="close-lightbox" type="button" aria-label="Close">×</button>
+
+      <button class="previous-photo" type="button" aria-label="Previous photo">
+        ←
+      </button>
+
+      <img alt="" />
+
+      <button class="next-photo" type="button" aria-label="Next photo">
+        →
+      </button>
+
+      <p class="photo-counter" aria-live="polite"></p>
+    </dialog>
+  </body>
+</html>
